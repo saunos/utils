@@ -3,14 +3,18 @@
 	"version": "2.1.0",
 	"author": "me",
 	"repository": {
-		"url": "https://github.com/saunos/utils"
+		"type": "git",
+		"url": "git+https://github.com/saunos/utils.git"
+	},
+	"publishConfig": {
+		"access": "public"
 	},
 	"main": "dist/index.cjs",
 	"module": "dist/index.js",
 	"devDependencies": {
 		"@biomejs/biome": "^1.9.4",
 		"@sinonjs/fake-timers": "^13.0.5",
-		"@types/bun": "^1.2.3",
+		"@types/bun": "^1.4.5",
 		"@types/sinonjs__fake-timers": "^8.1.5",
 		"bun-plugin-isolated-decl": "^0.1.9",
 		"es-toolkit": "^1.32.0",
@@ -103,7 +107,6 @@
 		"dist"
 	],
 	"license": "MIT",
-	"private": false,
 	"scripts": {
 		"test": "bun test --coverage",
 		"check": "biome check src/**/*",
