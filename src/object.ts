@@ -1,4 +1,5 @@
-import { flattenObject, set } from 'es-toolkit/compat'
+import { flattenObject } from 'es-toolkit'
+import { set } from 'es-toolkit/compat'
 
 /**
  * @category Object
